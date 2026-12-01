@@ -1,4 +1,3 @@
-import java.beans.beancontext.BeanContext;
 import java.util.ArrayList;
 
 public class Main {
@@ -17,9 +16,6 @@ public class Main {
 
         g.addExpense(dinner);
 
-        g.addPerson("Ana");
-        g.addPerson("Ben");
-
         ArrayList<String> cabSplit = new ArrayList<>();
         cabSplit.add("Ben");
         cabSplit.add("Cy");
@@ -28,6 +24,8 @@ public class Main {
         g.addExpense(cab);
 
         g.printExpenses();
+
+        g.printBalances();
 
     }
 }

@@ -58,8 +58,14 @@ public class Group {
 
     public void printBalances() {
         HashMap<String, Integer> balances = getBalances();
+        for (int i = 0; i < people.size(); i++){
+            String name = people.get(i);
+            int cents = balances.get(name);
+            String dollars = String.format("%.2f", cents / 100.0);
+            
+            System.out.println(name + ": $" + dollars);
 
-        System.out.println(balances);
+        }
 
     }
 }
