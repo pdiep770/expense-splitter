@@ -13,16 +13,21 @@ public class Main {
         dinnerSplit.add("Ana");
         dinnerSplit.add("Ben");
         dinnerSplit.add("Cy");
-        Expense Dinner = new Expense("Ana", 6000, "dinner", dinnerSplit);
-        g.addExpense(Dinner);
+        Expense dinner = new Expense("Ana", 6000, "Dinner", dinnerSplit);
+
+        g.addExpense(dinner);
+
+        g.addPerson("Ana");
+        g.addPerson("Ben");
 
         ArrayList<String> cabSplit = new ArrayList<>();
         cabSplit.add("Ben");
         cabSplit.add("Cy");
-        Expense Cab = new Expense("Ben", 3000, "cab", cabSplit)
+        Expense cab = new Expense("Ben", 3000, "Cab", cabSplit);
+
+        g.addExpense(cab);
 
         g.printExpenses();
-        System.out.println();
-        g.printBalances();
+
     }
 }
